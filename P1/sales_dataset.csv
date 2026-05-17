@@ -1,0 +1,25 @@
+OrderID,Date,Region,Category,Sub-Category,Product,Sales,Profit
+1001,2023-01-05,North,Electronics,Mobile,iPhone 13,70000,15000
+1002,2023-01-10,South,Furniture,Chair,Office Chair,5000,800
+1003,2023-02-12,East,Clothing,Men,T-Shirt,1200,300
+1004,2023-02-18,West,Electronics,Laptop,Dell Laptop,55000,12000
+1005,2023-03-02,North,Furniture,Table,Dining Table,15000,2500
+1006,2023-03-15,South,Electronics,Mobile,Samsung Galaxy,30000,6000
+1007,2023-04-05,East,Clothing,Women,Saree,4000,900
+1008,2023-04-20,West,Furniture,Sofa,Sofa Set,25000,5000
+1009,2023-05-01,North,Electronics,Headphones,Boat Headset,2000,400
+1010,2023-05-18,South,Clothing,Men,Shirt,1500,350
+1011,2023-06-10,East,Electronics,Laptop,HP Laptop,60000,13000
+1012,2023-06-25,West,Furniture,Bed,King Bed,20000,4000
+1013,2023-07-05,North,Clothing,Women,Kurti,1800,300
+1014,2023-07-20,South,Electronics,Mobile,Redmi Note,15000,2500
+1015,2023-08-08,East,Furniture,Chair,Plastic Chair,1200,200
+1016,2023-08-22,West,Electronics,Tablet,iPad,40000,9000
+1017,2023-09-03,North,Electronics,Laptop,Lenovo Laptop,45000,10000
+1018,2023-09-15,South,Furniture,Table,Study Table,7000,1200
+1019,2023-10-01,East,Clothing,Men,Jeans,2500,500
+1020,2023-10-18,West,Electronics,Mobile,OnePlus,35000,8000
+1021,2023-11-05,North,Furniture,Sofa,Mini Sofa,18000,3500
+1022,2023-11-20,South,Clothing,Women,Salwar,3000,600
+1023,2023-12-10,East,Electronics,Headphones,Noise Buds,2500,500
+1024,2023-12-22,West,Furniture,Bed,Queen Bed,22000,4500
